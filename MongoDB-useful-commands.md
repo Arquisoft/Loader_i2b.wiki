@@ -26,4 +26,6 @@ for(var i in dbs){
 }
 ```
 
+[Return home](https://github.com/Arquisoft/Loader_i2b/wiki)
+
 [Reference: StackOverflow](https://stackoverflow.com/questions/6376436/mongodb-drop-every-database)
