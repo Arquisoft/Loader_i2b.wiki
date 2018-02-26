@@ -9,5 +9,5 @@
 ## Index
 
 [Meetings](https://github.com/Arquisoft/Loader_i2b/wiki/Meetings)
-
+[MongoDB quick start guide](https://github.com/Arquisoft/Loader_i2b/wiki/MongoDB-quick-start-guide)
 [MongoDB useful commands](https://github.com/Arquisoft/Loader_i2b/wiki/MongoDB-useful-commands)
