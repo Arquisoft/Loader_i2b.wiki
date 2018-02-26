@@ -1,6 +1,6 @@
 # Meeting 3 - 26/02/2018
 
-* Rehacer los apartados: 1, 2.3, 4, 5, 6, 8, 9.4 del documento anterior.
+* Actualizar los apartados: 1, 2.3, 4, 5, 6, 8, 9.4 del documento anterior.
 ### Puntos a modificar
 * Jaime: 2, 5, 8
 * Sergio: 1, 4, 7
